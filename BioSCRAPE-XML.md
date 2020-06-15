@@ -1,6 +1,6 @@
 ## XML Specification Language
 
-Bioscrape's internal XML langauge will soon be depricated. Bioscrape now uses [Systems Biology Markup Language](http://co.mbine.org/standards/sbml) to save CRN models except models with Delay. Bioscrape can also load simple SBML models consisting of reactions (kinetic laws) with positive rates functions, assignment rules, and without compartments. For more information see [SBML Support](SBML Support)
+Bioscrape's internal XML langauge will soon be depricated. Bioscrape now uses [Systems Biology Markup Language](http://co.mbine.org/standards/sbml) to save CRN models except models with Delay. Bioscrape can also load simple SBML models consisting of reactions (kinetic laws) with positive rates functions, assignment rules, and without compartments. For more information see [SBML Support](SBML-Support)
 
 
 ### Important: Naming Rules
