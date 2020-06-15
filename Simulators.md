@@ -1,8 +1,11 @@
 For examples of how to actually do simulations, check the examples. Briefly,
 different simulation modes can be easily toggled using the following keywords in the `py_SimulateModel(timepoints, Model = ...)` wrapper:
+
 `stochastic = True / False` Switches between Stochastic (SSA) and determinstic (ODE simulation). Defaults to deterministic.
+
 `delay = False / True` adds delay to stochastic simulation. Deterministic simulation with delay is not supported. Using delay requires instantiating reactions with [delay](Delays). Defaults to False.
-'volume = False / True' adds volume parameter for SSA simulations. For single cell simulation with volume, use the (lineages package)[Lineage-Package]
+
+`volume = False / True` adds volume parameter for SSA simulations. For single cell simulation with volume, use the (lineages package)[Lineage-Package]
 
 Advanced users and people integrating bioscrape with cython should look at the 
 
