@@ -65,13 +65,11 @@ If you really really don't like Anaconda for some reason, you can also use your 
 
 Once you have Anaconda installed and updated along with the appropriate C++ compiler for your platform as outlined above, the installation process is the same on all operating systems. It is detailed below.
 
-To install the bioscrape package, first check it out or download and extract it from GitHub [here](https://github.com/ananswam/bioscrape). Go into the bioscrape directory and run
+To install the bioscrape package, first check it out or download and extract it from GitHub [here](https://github.com/biocircuits/bioscrape). Go into the bioscrape directory and run
 
     python setup.py install
 
-Warning: pip install currently not working! Please follow the above instructions. If you have pip installed, you can get bioscrape by just running the following command from the terminal, which will automatically get the repository and then install the package.
 
-    pip install https://github.com/ananswam/bioscrape/archive/v0.0.1.tar.gz
 
 The installation will cause a bunch of C++ to be compiled. This may create a bunch of warnings and text. If there are no **errors**, you are fine and have probably completed a successful installation and can attempt to run the testing notebook.
 
