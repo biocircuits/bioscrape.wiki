@@ -1,4 +1,4 @@
-For examples of how to actually do simulations, check the examples. Briefly,
+For examples of how to actually do simulations, check [this notebook](https://github.com/biocircuits/bioscrape/blob/master/examples/Basic%20Examples%20-%20START%20HERE.ipynb). Briefly,
 different simulation modes can be easily toggled using the following keywords in the `py_SimulateModel(timepoints, Model = ...)` wrapper:
 
 `stochastic = True / False` Switches between Stochastic (SSA) and determinstic (ODE simulation). Defaults to deterministic.
@@ -7,7 +7,7 @@ different simulation modes can be easily toggled using the following keywords in
 
 `volume = False / True` adds volume parameter for SSA simulations. For single cell simulation with volume, use the (lineages package)[Lineage-Package]
 
-Advanced users and people integrating bioscrape with cython should look at the 
+Advanced users and developers can check out [this notebook](https://github.com/biocircuits/bioscrape/blob/master/examples/Advanced%20Examples%20-%20Direct%20Simulator%20Instantiation.ipynb) for more details on running simulations more directly.
 
 # Built-in Simulators
 
