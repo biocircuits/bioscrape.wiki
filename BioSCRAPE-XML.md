@@ -1,5 +1,8 @@
 ## XML Specification Language
 
+Bioscrape's internal XML langauge will soon be depricated. Bioscrape now uses (Systems Biology Markup Language)[http://co.mbine.org/standards/sbml] to save CRN models except models with Delay. Bioscrape can also load simple SBML models consisting of reactions (kinetic laws) with positive rates functions, assignment rules, and without compartments.
+
+
 ### Important: Naming Rules
 
 As a rule, names should not contain any strange characters. Basically, only use alpha numeric characters and underscores in the names of parameters and species and do not start names with numbers. Do not use whitespace, colons, semicolons, ^, |, etc. as part of your species and parameter names. Additionally, simple functions like abs, log, exp, and heaviside are reserved keywords for functions, so do not use them as variable names. Also, the variable t is reserved for time and should not be used as a variable name. The word volume is reserved for cell volume and also should not be used as a variable name.
