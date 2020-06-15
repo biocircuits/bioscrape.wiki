@@ -38,6 +38,8 @@ The standard compiler on Windows is the one that comes with Visual C++. You can 
 
 #### Python dependencies
 
+WARNING: It is very important that the appropriate C++ compiler is installed BEFORE the python dependencies.
+
 ##### The easy way
 
 The easy way to get all the required Python dependencies is to use [Anaconda](https://www.continuum.io/downloads). Make sure you download the Python 3 version for your machine (64 bit). If you already have Anaconda, then no need to download and install again.
