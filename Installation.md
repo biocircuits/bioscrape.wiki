@@ -35,6 +35,9 @@ The standard compiler on Windows is the one that comes with Visual C++. You can 
 2. VC++ 2019 v142 toolset (x86, x64) or VC++ 2017 v141 toolset (x86, x64)[option name varies slightly and there may be multiple items with the same/similar name; install them all]. 
 3. Visual C++ 2019 Redistributable Update [Visual C++ 2017 Redistributable Update also OK]. 
 4. Windows 10 SDK (10.0.16299.0) for Desktop C++ [option name may vary slightly]
+5. Desktop development c++
+
+Note: if you have errors installing Bioscrape in the later steps, such as "cannot find vcvarsall.bat" or linkage errors (compilation warnings are OK) you can also try installing Visual Studio Community from [this link](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=vs-2019). 
 
 #### Python dependencies
 
