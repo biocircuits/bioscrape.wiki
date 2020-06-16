@@ -29,6 +29,7 @@ If you are trying to install and are getting errors that suggest some files are 
     xcode-select --install
 
 ##### Windows
+If you already have Anaconda installed (and don't have a C++ compiler which already works with python), you will first need to [uninstall Anaconda](https://docs.anaconda.com/anaconda/install/uninstall/).
 
 The standard compiler on Windows is the one that comes with Visual C++. You can get the compiler from [here](https://visualstudio.microsoft.com/visual-cpp-build-tools/). When installing visual C++, you need to make sure that the following features are downloaded and installed by selecting a custom install and making sure the following boxes are selected (adding additional features is okay as well):
 1. Visual C++ Build tools core features [typically selected automatically]
