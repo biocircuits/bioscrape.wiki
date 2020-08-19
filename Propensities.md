@@ -37,11 +37,12 @@ A negative hill function propensity proportional to species d, with desaturating
 
 ## General Propensities
 
-If these propensity types don't work for you, you can also create any custom combination of species, parameters, numbers, and volume that you can assemble together with standard parentheses, exponents, addition/subtraction and  multiplication/division. The general propensities also can handle functions of time as well as step functions, log, and exp. However, using this type of propensity might be somewhat slower, so always use the massaction type when you can if you want fast simulations.
+If these propensity types don't work for you, you can also create any custom combination of species, parameters, numbers, and volume that you can assemble together with standard parentheses, exponents, addition/subtraction and  multiplication/division. The general propensities also can handle functions of time as well as step functions, log, exp, Min, and Max (note capitalization). However, using this type of propensity might be somewhat slower, so always use the massaction type when you can if you want fast simulations.
 
     <propensity type="general" rate=" 0.15 + X / (X+_Kx) * Y^_n / (Y^_n+_Ky^_n)" />
     <propensity type="general" rate="log(exp(heaviside(t-4)*(t-4)))*_beta" />
     <propensity type="general" rate="(x+1)**2-x**2-2*x-1+t*_alpha" />
+    <propensity type="general" rate="Min(_v1*X, _v2*Y)" />
 
 The rate field contains the entire form of the propensity. In this case, we have a small leak of 0.15 added to an AND gate on two species X and Y, where both X and Y must be high for this reaction to fire. Note that the parser needs to know what is a species and what is a parameters, so parameter named are tagged with a preceding underscore character to let the parser know that what follows is a parameter. The top line specifies three parameters Kx, Ky, and n, and creates a sum of 0.15 with a product of Hill functions in X and Y where the Hill coefficient for X is 1, but the Hill coefficient for Y is a parameter n. The next two lines show the more complex expressions that are possible.
 
