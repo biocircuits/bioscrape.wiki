@@ -61,6 +61,10 @@ Then, in order to get the required dependencies, run the following commands.
     conda install -c astropy emcee
     conda install -c sbmlteam python-libsbml
 
+NOTE: if you are running python 3.8, you may need to install a different version of libsbml via:
+
+    pip install python-libsbml
+
 ##### The hard way (NOT RECOMMENDED)
 
 Please use anaconda to ensure that bioscrape installs properly.
