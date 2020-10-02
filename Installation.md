@@ -4,7 +4,7 @@
 
 ### Required dependencies
 
-**Important:** To use this package you must be using a **64-bit** version of Python **3**. [As of October, 2020 python 3.7 is recommended. Not all the required packages are compatible with 3.8 (see the installation instructions for more details)].
+**Important:** To use this package you must be using a **64-bit** version of Python **3**. [As of October, 2020 python 3.7 is recommended. Not all the required packages are compatible with 3.8. See the installation instructions for more details.]
 
 #### C++ Compiler
 
