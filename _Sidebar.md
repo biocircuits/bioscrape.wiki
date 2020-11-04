@@ -24,6 +24,6 @@
 
 * [Cell Lineage Simulation](Lineage-Package)
 
-* [Parameter Inference and Identification](Parameter-Inference-and-Identification)
+* [Parameter Inference](Parameter-Inference)
 
 * [SBML Support](SBML-Support)
