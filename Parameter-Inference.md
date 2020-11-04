@@ -61,7 +61,7 @@ def custom_prior(param_name, param_value):
     # calculate probability p
     return p
 ```
- 
+For an example on how to run custom prior distribution, check out the prior distribution notebook in `inference examples` directory.
 ### Likelihood options
 
 
