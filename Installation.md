@@ -1,5 +1,7 @@
 # Installation
 
+`pip install bioscrape` is the easiest way to install the software and all its dependencies. However, this requires that you have cython and a C++ compiler already configured appropriately with your python environment (Bioscrape is compiled on installation in order to ensure compatability across different operating systems and hardware). If pip fails, please see the below information on setting up the dependencies in your system.
+
 ## Prereqs and Dependencies
 
 ### Required dependencies
