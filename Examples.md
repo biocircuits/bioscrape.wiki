@@ -1,1 +1,1 @@
-If you prefer to learn by example, then check out the examples found here: https://github.com/ananswam/bioscrape/tree/master/examples.
+If you prefer to learn by example, then check out the examples found here: https://github.com/biocircuits/bioscrape/tree/master/examples
