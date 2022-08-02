@@ -1,6 +1,6 @@
 # Types of propensities
 
-Below the different built in propensity types are outlined. These propensities can also be called using the model API Model.create_propensity and Model.create_reaction functions. These functions both take the argument propensity_type which is a string of the type attribute of the propensity and propensity_param_dict which is a dictionary containing all other attributes. For example, propensity_type for the mass action propensity below is "massaction" and the propensity_param_dict would be {"k":"k1", "species":"X*Y*Z"}.
+Below the different built in propensity types are outlined. These propensities can also be called using the model API Model.create_propensity and Model.create_reaction functions. These functions both take the argument propensity_type which is a string of the type attribute of the propensity and propensity_param_dict which is a dictionary containing all other attributes. For example, propensity_type for the mass action propensity below is "massaction" and the propensity_param_dict would be `{"k":"k1", "species":"X*Y*Z"}`.
 
 ## Reaction with Mass-Action Propensity
 ```
