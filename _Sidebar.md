@@ -12,8 +12,6 @@
 
 ### Documentation
 
-* [BioSCRAPE XML](BioSCRAPE-XML)
-
 * [Model API](Model-API)
 
 * [Simulators](Simulators)
