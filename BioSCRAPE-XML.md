@@ -1,6 +1,6 @@
-## XML Specification Language
+## XML Specification Language (now deprecated)
 
-Bioscrape's internal XML langauge will soon be depricated. Bioscrape now uses [Systems Biology Markup Language](http://co.mbine.org/standards/sbml) to save CRN models except models with Delay. Bioscrape can also load simple SBML models consisting of reactions (kinetic laws) with positive rates functions, assignment rules, and without compartments. For more information see [SBML Support](SBML-Support)
+> Bioscrape's internal XML langauge is now deprecated! Bioscrape now uses [Systems Biology Markup Language](http://co.mbine.org/standards/sbml) to save CRN models except models with Delay. Bioscrape can also load simple SBML models consisting of reactions (kinetic laws) with positive rates functions, assignment rules, and without compartments. For more information see [SBML Support](SBML-Support) If you stumbled upon this page for a reason, it is probably best to jump to the Github issues page and let us know why you're here. For posterity's sake, here's the old Bioscrape XML description.
 
 
 ### Important: Naming Rules
@@ -27,10 +27,6 @@ The propensity field specifies the reaction rate/propensity. The type field tell
 The delay field specifies the delay. The type field again tells you the type of delay. In this case, we have a fixed delay, and the delay="tx_delay" tells us that parameter tx_delay contains the value of that fixed delay.
 
 Details on different kinds of [propensities](Propensities) and [delays](Delays) can be found in the propensity functions and delay functions wiki pages, respectively.
-
-RULE Specification: TODO
-
-SPECIE and PARAMETER DECLARATION AND INITIALIZATION: TODO
 
 ### General Equations: 
 General propensities and assignment rules make use of general algebraic equations. The kinds of expressions and functions supported are detailed below.
