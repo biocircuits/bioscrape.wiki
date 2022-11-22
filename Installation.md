@@ -1,6 +1,15 @@
 # Installation
 
-`pip install bioscrape` is the easiest way to install the software and all its dependencies. However, this requires that you have cython and a C++ compiler already configured appropriately with your python environment (Bioscrape is compiled on installation in order to ensure compatability across different operating systems and hardware). If pip fails, please see the below information on setting up the dependencies in your system.
+`pip install bioscrape` is the easiest way to install the software and all its dependencies. However, this requires that you have a C++ compiler already configured appropriately with your Python environment (Bioscrape is compiled on installation in order to ensure compatability across different operating systems and hardware). If pip fails, please see the below information on setting up the dependencies in your system.
+
+You can also try to run the package without installing through Google Colab. We have provided three Python notebooks to get started, however, there are many more in the examples folder that is provided with the repository. 
+
+
+* Getting started with Bioscrape: [![Bioscrape Core](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/biocircuits/bioscrape/blob/colab-ipynb/examples/Basic%20Examples%20-%20START%20HERE.ipynb#scrollTo=Jmm8mTPfhMMS)
+
+* Bioscrape analysis features: [![Bioscrape Sensitivity Analysis](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/biocircuits/bioscrape/blob/colab-ipynb/examples/Sensitivity%20Analysis%20using%20Bioscrape.ipynb#scrollTo=Gu1r4H4ti_z7)
+
+* Parameter inference with Bioscrape: [![Bioscrape Inference](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/biocircuits/bioscrape/blob/colab-ipynb/inference%20examples/Bioscrape%20Inference%20-%20Getting%20Started.ipynb#scrollTo=yvYVliBgjyzF)
 
 ## Prereqs and Dependencies
 
