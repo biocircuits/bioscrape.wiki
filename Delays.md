@@ -58,7 +58,3 @@ This will create a delay queue that is capable of storing events up to num_timep
     q.py_add_reaction(time, rxn_id, amount)
 
 The time is the time that the reaction occurs, the reaction ID is the index of that reaction in the stoichiometric matrix, and the amount is the number of times you want that reaction to fire at the specified time. This would typically be 1.0 since the reaction would usually fire once in a stochastic simulation, but in some cases you might want it to fire multiple times. If you want to set up a delay simulation with reactions queued up as part of the initial state, you can create a queue and use py_add_reaction() to pre-queue reactions that will occur.
-
-
-# Specifying Custom Delay Objects:
-TODO
