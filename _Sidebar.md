@@ -8,7 +8,7 @@
 
 [Examples](Examples)
 
-[Citing and Feedback](#citing-and-feedback)
+[Citing and Feedback](Home#citing-and-feedback)
 
 ### Documentation
 
