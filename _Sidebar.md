@@ -8,8 +8,6 @@
 
 [Examples](Examples)
 
-[Citing and Feedback](Home#citing-and-feedback)
-
 ### Documentation
 
 * [Model API](Model-API)
