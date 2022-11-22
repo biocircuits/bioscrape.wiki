@@ -1,34 +1,55 @@
-# Types of delays
+# Delays in Bioscrape
+In stochastic simulations, bioscrape supports delay. In a delay reaction, delay inputs/outputs are consumed/produced after some amount of delay. Reactions may have a mix of delay and non-delay inputs and outputs. Bioscrape innately supports a number of delay-types:
 
-The delays are also specified by a type and relevant fields. A delay must be specified for each reaction.
+Note that delays and delay inputs/outputs will be ignored if a model with delays is simulated deterministically.
+
+# Types of delays
+1. fixed: constant delay with parameter "delay".
+2. Gaussian: gaussian distributed delay with parameters "mean" and "std".
+3. Gamma: gamma distributed delay with shape parameter "k" and scale parameter "theta".
+
+Delays for each reaction can be specified in a Bioscrape model.
 
 ## No Delay
 
-    <delay type="none" />
-
-If there is no delay, just use this tag to specify that there is no delay.
+By default, all reactions are created without a delay.
 
 ## Fixed Delay
 
-    <delay type="fixed" delay="param1" />
+The reaction below creates a product "B" from "A" with a massaction propensity after a fixed delay.
 
-If the delay is a fixed constant, then set the delay to a fixed constant specified by the parameter param1.
+```
+rxn = (["A"], ["A"], "massaction", {"k":2},
+       "fixed", [], ["T"], {"delay":"k_delay"})
+```
+
+If the delay is a fixed constant, then set the delay to a fixed constant specified by the parameter "k_delay" in the model.
 
 ## Gaussian Delay
 
-    <delay type="gaussian" mean="m" std="s">
+The reaction below creates a product "T" from "G" with a `proportionalhillpositive` propensity after a delay that has a Gaussian distribution.
+
+```
+rxn = (["G"], ["G"], "proportionalhillpositive", {"d":"G", "s1":"I", "k":"ktx", "K":"KI", "n":"n"},
+       "gaussian", [], ["T"], {"mean":10.0, "std":1.0})
+```
 
 If the delay is Gaussian, then it is distributed according to a normal distribution with mean parameter mean and standard deviation parameter std.
 
 ## Gamma Distributed Delay
 
-    <delay type="gamma" k="k1" theta="theta1" />
+The following line creates a reaction that forms a product "X" from "T" with a `hillpositive` propensity after a delay that is gamma distributed.
 
-If the delay is distributed with a gamma distribution as is commonly the case in biological circuits, then you can specify that the delay type is gamma with k1 and theta1 being parameters that contain the k and theta parameters of the gamma distribution.
+```
+rxn2d = (["T"], ["T"], "hillpositive", {"s1":"T", "k":"ktl", "K":"KR", "n":1},
+        "gamma", [], ["X"], {"k":10.0, "theta":3.0})
+```
 
-# The Delay Queue
+If the delay is distributed with a gamma distribution as is commonly the case in biological circuits, then you can specify that the delay type is gamma with "k" and "theta" being parameters that contain the k and theta parameters of the gamma distribution.
 
-To do simulations with delay, you must create a delay queue object that stores reactions that have been queued up to happen in the future. This is part of the initial state because the initial state is both the current species level as well as any reactions that have been queued up to occur. Currently, the only type of delay queue object available is called an ArrayDelayQueue and one can be created with the code
+# Advanced: The Delay Queue
+
+To do simulations with delay, you may also create a delay queue object that stores reactions that have been queued up to happen in the future. This is part of the initial state because the initial state is both the current species level as well as any reactions that have been queued up to occur. Currently, the only type of delay queue object available is called an ArrayDelayQueue and one can be created with the code
 
     q = ArrayDelayQueue.setup_queue(num_reactions, num_timepoints, dt)
 
