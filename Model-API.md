@@ -1,8 +1,7 @@
-This page is an overview of an internal model API for bioscrape currently in the WPDev Branch. This API allows for models to be constructed programmatically as well as through BioSCRAPE XML or SBML files.
+This page is an overview of an internal model API for bioscrape. This API allows for models to be constructed programmatically as well as through SBML files.
 
 # Creating Models
-Models can be created from bioscape xml files, lists of species, reactions, parameters, and rules, or a combination of the above.
-
+Models can be created from SBML files, lists of species, reactions, parameters, and rules, or a combination of the above.
 ## bioscrape.types.Model.__init__ [Constructor]
 
 #### Inputs: 
@@ -12,7 +11,7 @@ Models can be created from bioscape xml files, lists of species, reactions, para
 * parameters = []: A list of parameters to add to the model. Parameters are represented as a tuples: (param_name(str), param_value(float)).
 * rules = []: A list of rules to add to the model. Rules are represented as tuples: (rule_type (str), rule_attributes (dictionary), rule_frequency (str)). See create_rule for more details. 
 * initial_condition_dict = {}: a dictionary {Specie(str) : initial_amount(int/double)}. Species not passed in this way default to a value of 0.
-
+* sbml_filename = (str), A string for the SBML file. This argument cannot be used together with the above model construction arguments in the Model constructor call. However, once you have created a model (either using an SBML or using species, reactions), you can edit the model however you like.
 
 # Creating Reactions
 Reactions can be created automatically if they use the default supported types with Model.create_reaction. Reactions with custom delay types and propensity types (such as user defined delays and propensities) can be added to the model with Model._add_reaction.
@@ -66,7 +65,7 @@ Creates a rule using one of the supported rule types.
 * rule_frequency (str): frequency of how often the rule is updated.
   * Supported Frequencies: "repeated" (updated every simulation step)
 
-# Adding and Setting Species Values
+# Helpful utility functions for species and parameters
 Species are usually added automatically from reactions and rules. However they can also be added directly and have their initial conditions changed (the default is always 0). 
 
 ## Model.set_species
@@ -108,3 +107,16 @@ Sets the value of a parameter and adds it to the model (if its not already in th
 Inputs:
 * param_name (str): the name of the parameter
 * param_value (double): the value of the parameter
+
+## Model.get_parameter_dictionary
+Get the dictionary of parameter names and values in the model.
+
+Output:
+* params_dict (dict): the dictionary with key as parameter names and values for the parameter values
+
+## Model.get_species_dictionary
+Get the dictionary of species names and initial values in the model.
+
+Output:
+* species_dict (dict): the dictionary with key as species names and values for the species initial values
+
