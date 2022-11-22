@@ -16,7 +16,7 @@ By default, all reactions are created without a delay.
 
 ## Fixed Delay
 
-The reaction below creates a product "B" from "A" with a massaction propensity after a fixed delay.
+The reaction below creates a product "B" from "A" with a `massaction` propensity after a fixed delay.
 
 ```
 rxn = (["A"], ["A"], "massaction", {"k":2},
