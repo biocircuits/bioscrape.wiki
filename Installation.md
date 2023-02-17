@@ -11,6 +11,8 @@ You can also try to run the package without installing through Google Colab. We 
 
 * Parameter inference with Bioscrape: [![Bioscrape Inference](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/biocircuits/bioscrape/blob/colab-ipynb/inference%20examples/Bioscrape%20Inference%20-%20Getting%20Started.ipynb#scrollTo=yvYVliBgjyzF)
 
+To run the example notebooks in the Github repository, you can either clone the repository by running `git clone https://github.com/biocircuits/bioscrape/` from your terminal/the Anaconda command prompt on Windows or create an online [Github Codespace](https://github.com/features/codespaces) from the repository. To run the example jupyter notebooks, you can open the open the `.ipynb` files in the examples/ directory. Note that a [Jupyter notebook installation](https://jupyter.org/install) is required to setup a Jupyter notebook kernel (with a Python version >=3.7) that you can use to run the example notebooks.
+
 ## Prereqs and Dependencies
 
 ### Required dependencies
