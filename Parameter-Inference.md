@@ -34,6 +34,7 @@ Example: `{'k1': ['uniform', 0,10]}` sets the prior for the parameter `k1` as un
 * Gaussian: To give a gaussian prior to a parameter use, prior-type-key: `"gaussian"`.  The `prior_parameter1` is the mean of the gaussian distribution and the `prior_parameter2` is the standard deviation.
 
 Example: `{'k1': ['gaussian', 0, 10]}` sets the prior for the parameter `k1` as gaussian(0,10). 
+Example: `{'k1': ['gaussian', 0, 10, 'positive']}` sets the prior for the parameter `k1` as gaussian(0,10) but with only positive values. 
 
 * Exponential: To give a exponential prior to a parameter use, prior-type-key: `"exponential"`.  The `prior_parameter1` is the inverse of the mean of exponential distribution.
 
