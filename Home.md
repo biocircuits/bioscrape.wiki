@@ -30,6 +30,6 @@ The bioscrape package is a Python package for doing the types of modeling and co
 
 ## Citing and Feedback
 
-If you have feedback on the software, please feel free to contact [Prof. Richard M. Murray](http://www.cds.caltech.edu/~murray/wiki/Main_Page#Contact) at Caltech. For citing, please cite [this article](https://www.biorxiv.org/content/10.1101/121152v3).
+If you have feedback on the software, please feel free to create an issue on this GitHub repository or contact the authors. For citing, please cite [this article](https://www.biorxiv.org/content/10.1101/121152v3).
 
 
